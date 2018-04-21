@@ -1,5 +1,6 @@
 # Welcome to the group B wiki! 
-## Week 1-5- The group learned how to use Github and how to share HTML and CSS coding in repositories. 
+## Week 1-5- 
+<p> The group learned how to use Github and how to share HTML and CSS coding in repositories. </p>
 ## Week 6- The group discussed ideas for a possible microsite project. 3D printing was selected and the base of information was determined to be the existing Dominican University 3D printing information from the media center lib guide and from the wordpress announcement page. 
 ## Week 7- The group each drew up different personas that we thought would want to use this website and from there determined who we would be designing the website for. We discussed which persona to choose and highlighted the strengths and weaknesses of language and design of that persona on the discussion board. 
 ## Week 8- The members each did a moodboard and put together a group mockup for what our 3D printing website could look like. This content was determined using the discussion board and slack meetings. The mockup included images, layout, and color codes/styles that we would use for the rest of the project. 
